@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 3色の帯が入った駅名標 -->
+  <rect x="3" y="9" width="58" height="46" rx="6" fill="#fff" stroke="#1c2328" stroke-width="5"/>
+  <path fill="#00845a" d="M5.5 33h17.7v11H5.5z"/>
+  <path fill="#c0237a" d="M23.2 33h17.6v11H23.2z"/>
+  <path fill="#e07800" d="M40.8 33h17.7v11H40.8z"/>
+  <path stroke="#1c2328" stroke-width="5" stroke-linecap="round" d="M18 22.5h28"/>
+</svg>
