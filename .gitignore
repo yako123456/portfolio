@@ -1,0 +1,3 @@
+# Claude Code の個人用の設定（許可したコマンドなど）と、作業用のコピー
+.claude/settings.local.json
+.claude/worktrees/
